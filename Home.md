@@ -5,3 +5,9 @@ Bienvenido a la Wiki de Ppbe!
 
 Se descargará la información del MEI usando la API de la NOOA.
 
+1. Se obtuvo el token para poder tener acceso a la API de la NOOA:
+
+email: eric.davila@eseisa.com
+
+Token: oVkeEABgiMFgqfISzegFzHkmqqaccoAa
+ 
