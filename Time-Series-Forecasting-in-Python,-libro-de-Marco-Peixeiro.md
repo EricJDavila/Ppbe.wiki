@@ -18,6 +18,18 @@ La pronosticación es la predicción del futuro usando los datos históricos y e
 
 ![RutaPronostico](https://user-images.githubusercontent.com/42689546/176940555-307302a9-2377-4502-9832-921ab3e0698b.jpg)
 
+A continuación aplicaremos esta ruta del camino al pronóstico del **Índice Multivariado de El Niño (MEI)**. Esta es una variable crítica para pronosticar los precios de bolsa a 6 años, de diciembre de 2022 a diciembre de 2028.
 
+### Establezca una meta
+Se desean conocer los pronósticos de los valores del MEI desde diciembre de 2022 a diciembre de 2028, con el fin de pronosticar los volúmenes de lluvias, los cuales se suponenen que tienen influencia en los precios de energía en bolsa.
+
+### Determine lo que se debe pronosticar para alcanzar la meta
+Para alcanzar la meta final, que es el pronóstico de los precios de energía en bolsa y como un paso intermedio, se  deben pronosticar los valores mensuales del MEI.
+
+### Establezca el horizonte del pronóstico
+Teniendo en cuenta que el horizonte que se pretende manejar para la compra de energía es de seis (6) años, de manera consistente también el horizonte del pronostico será de seis(6) años.
+
+### Recolecte los datos
+Los datos del MEI son los publicados mensualmente por el IRI/ NOOA en su versión 2. Las series de tiempo mensuales del MEI van de enero de 1979 a mayo de 2022.
    
 
