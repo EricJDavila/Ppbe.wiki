@@ -16,7 +16,8 @@ Los **residuales** representan el comportamiento que no puede ser explicado por 
 ## Vista a "ojo de pájaro" del pronóstico de series de tiempo
 La pronosticación es la predicción del futuro usando los datos históricos y el conocimiento de eventos futuros que pueden afectar el pronóstico.
 
-![Uploading "G:\Mi unidad\Cepsa\P10CAR22\ea\RutaPronostico.jpg"]
+![RutaPronostico](https://user-images.githubusercontent.com/42689546/176940555-307302a9-2377-4502-9832-921ab3e0698b.jpg)
+
 
    
 
