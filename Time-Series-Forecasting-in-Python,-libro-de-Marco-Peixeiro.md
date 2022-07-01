@@ -32,5 +32,11 @@ Teniendo en cuenta que el horizonte que se pretende manejar para la compra de en
 ### Recolecte los datos
 Los datos del MEI son los publicados mensualmente por el IRI/ NOOA en su versión 2. Las series de tiempo mensuales del MEI van de enero de 1979 a mayo de 2022. Son casi 43 años de datos mensuales, casi 500 datos.
 
-   
+### Desarrolle un modelo de pronóstico
+Con nuestros datos historicos en la mano, ya estamos listos para desarrollar un modelo de pronóstico. Aquí es determinamos si hay una tendencia o un patrón estacional.
+
+Si observamos estacionalidad, entonces un modelo **SARIMA** debería ser relevante porque este modelo usa efectos estacionales para producir los pronósticos. Si se tienen en cuenta variables exógenas para la prediccción entonces se debería usar un modelo **SARIMAX**. 
+Si se colecciona una gran cantidad de datos, por ejemplo, datos horarios de precios de bolsa durante 20 años, entonces se podrían usar redes neuronales para apalancar esta gran cantidad de datos de entrenamiento. A diferencia de los métodos de aprendizaje estadístico, el aprendizaje profundo tiende a producir mejores modelos, a medida que más datos son usados para el entrenamiento.
+
+En cualquier modelo que usted desarrolle, usted deberá usar parte de sus datos de prueba como un conjunto de prueba para evaluar el desempeño de su modelo. El conjunto de prueba siempre deben ser los puntos de datos más recientes y deben ser representativos del horizonte de pronosticación. En nuestro caso deberían ser 72 puntos pronosticados.       
 
