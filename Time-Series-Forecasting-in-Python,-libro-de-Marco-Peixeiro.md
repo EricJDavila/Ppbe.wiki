@@ -40,5 +40,8 @@ Si se colecciona una gran cantidad de datos, por ejemplo, datos horarios de prec
 
 En cualquier modelo que usted desarrolle, usted deberá usar parte de sus datos de prueba como un conjunto de prueba para evaluar el desempeño de su modelo. El conjunto de prueba siempre deben ser los puntos de datos más recientes y deben ser representativos del horizonte de pronosticación. En nuestro caso deberían ser 72 puntos pronosticados.
 
-El desempeño del modelo es evaluado mediante una métrica de error, tal como el Error Cuadrado Promedio (MSE) por ejemplo.         
+El desempeño del modelo es evaluado mediante una métrica de error, tal como el Error Cuadrado Promedio (MSE) por ejemplo. Esta es una forma de evaluar que tan lejos están nuestras predicciones de los valores reales. El modelo con el más bajo MSE es nuestro modelo de mejor desempeño y es con el que nos movemos al próximo paso.
+
+### Despliegue a producción
+Una vez nosostros tenemos un modelo campeón, debemos desplegarlo a producción.          
 
