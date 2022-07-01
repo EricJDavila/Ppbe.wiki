@@ -8,9 +8,15 @@ Podemos entender mejor unas series de tiempo si observamos sus componentes: **un
 
 La **tendencia** representa los cambios de movimiento lento en unas series de tiempo. Es responsable por hacer que las series gradualmente aumenten o disminuyan a medida a través del tiempo.
 
+![RutaPronostico]("G:\Mi unidad\Cepsa\P10CAR22\ea\RutaPronostico.jpg")
 El componente de **estacionalidad** representa los patrones estacionales de las series. Los ciclos ocurren repetidamente sobre un periodo fijo de tiempo.
 
 Los **residuales** representan el comportamiento que no puede ser explicado por los componentes de la tendencia y la estacionalidad. Ellos corresponden a errores aleatorios, también denominados **ruido blanco**.
+
+## Vista a "ojo de pájaro" del pronóstico de series de tiempo
+La pronosticación es la predicción del futuro usando los datos históricos y el conocimiento de eventos futuros que pueden afectar el pronóstico.
+
+
 
    
 
