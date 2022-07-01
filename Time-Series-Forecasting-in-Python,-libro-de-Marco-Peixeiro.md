@@ -38,5 +38,7 @@ Con nuestros datos historicos en la mano, ya estamos listos para desarrollar un 
 Si observamos estacionalidad, entonces un modelo **SARIMA** debería ser relevante porque este modelo usa efectos estacionales para producir los pronósticos. Si se tienen en cuenta variables exógenas para la prediccción entonces se debería usar un modelo **SARIMAX**. 
 Si se colecciona una gran cantidad de datos, por ejemplo, datos horarios de precios de bolsa durante 20 años, entonces se podrían usar redes neuronales para apalancar esta gran cantidad de datos de entrenamiento. A diferencia de los métodos de aprendizaje estadístico, el aprendizaje profundo tiende a producir mejores modelos, a medida que más datos son usados para el entrenamiento.
 
-En cualquier modelo que usted desarrolle, usted deberá usar parte de sus datos de prueba como un conjunto de prueba para evaluar el desempeño de su modelo. El conjunto de prueba siempre deben ser los puntos de datos más recientes y deben ser representativos del horizonte de pronosticación. En nuestro caso deberían ser 72 puntos pronosticados.       
+En cualquier modelo que usted desarrolle, usted deberá usar parte de sus datos de prueba como un conjunto de prueba para evaluar el desempeño de su modelo. El conjunto de prueba siempre deben ser los puntos de datos más recientes y deben ser representativos del horizonte de pronosticación. En nuestro caso deberían ser 72 puntos pronosticados.
+
+El desempeño del modelo es evaluado mediante una métrica de error, tal como el Error Cuadrado Promedio (MSE) por ejemplo.         
 
