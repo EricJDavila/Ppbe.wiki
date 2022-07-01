@@ -6,7 +6,7 @@ Las series de tiempo son un conjunto de datos ordenados en el tiempo. Los datos 
 ### 1.1.1. Componentes de una serie de tiempos
 Podemos entender mejor unas series de tiempo si observamos sus componentes: **una tendencia**, **una estacionalidad** y **unos residuales**. La visualización de los componentes de las series de tiempo se denomina **descomposición**.
 
-La ** tendencia** representa los cambios de movimiento lento en unas series de tiempo. Es responsable por hacer que las series gradualmente aumenten o disminuyan a medida a través del tiempo.
+La **tendencia** representa los cambios de movimiento lento en unas series de tiempo. Es responsable por hacer que las series gradualmente aumenten o disminuyan a medida a través del tiempo.
 
 El componente de **estacionalidad** representa los patrones estacionales de las series. Los ciclos ocurren repetidamente sobre un periodo fijo de tiempo.
 
