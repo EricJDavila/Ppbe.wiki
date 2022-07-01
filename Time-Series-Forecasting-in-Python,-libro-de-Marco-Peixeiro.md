@@ -30,6 +30,7 @@ Para alcanzar la meta final, que es el pronóstico de los precios de energía en
 Teniendo en cuenta que el horizonte que se pretende manejar para la compra de energía es de seis (6) años, de manera consistente también el horizonte del pronostico será de seis(6) años.
 
 ### Recolecte los datos
-Los datos del MEI son los publicados mensualmente por el IRI/ NOOA en su versión 2. Las series de tiempo mensuales del MEI van de enero de 1979 a mayo de 2022.
+Los datos del MEI son los publicados mensualmente por el IRI/ NOOA en su versión 2. Las series de tiempo mensuales del MEI van de enero de 1979 a mayo de 2022. Son casi 43 años de datos mensuales, casi 500 datos.
+
    
 
